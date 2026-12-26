@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3665-twisted-mirror-path-count](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/3665-twisted-mirror-path-count) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3842-toggle-light-bulbs](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/3842-toggle-light-bulbs) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/3886-sum-of-sortable-integers) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/3942-minimum-operations-to-sort-a-permutation) |
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3483-unique-3-digit-even-numbers](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/3483-unique-3-digit-even-numbers) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3842-toggle-light-bulbs](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
@@ -176,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2333-minimum-sum-of-squared-difference](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3842-toggle-light-bulbs](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/3886-sum-of-sortable-integers) |
 ## Heap (Priority Queue)
 |  |
@@ -488,6 +491,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/1920-build-array-from-permutation) |
+| [3842-toggle-light-bulbs](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/3842-toggle-light-bulbs) |
 ## Graph Theory
 |  |
 | ------- |
