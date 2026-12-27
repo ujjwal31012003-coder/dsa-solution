@@ -134,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Hash Table
 |  |
@@ -292,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3870-count-commas-in-range](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/3871-count-commas-in-range-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/3894-traffic-signal-color) |
 ## String Matching
 |  |
 | ------- |
@@ -498,6 +500,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/1920-build-array-from-permutation) |
 | [3842-toggle-light-bulbs](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/3894-traffic-signal-color) |
 ## Graph Theory
 |  |
 | ------- |
