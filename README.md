@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/0016-3sum-closest) |
 | [0049-group-anagrams](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/0053-maximum-subarray) |
+| [0066-plus-one](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/0066-plus-one) |
 | [0079-word-search](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/0079-word-search) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0119-pascals-triangle-ii](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/0119-pascals-triangle-ii) |
@@ -284,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/0013-roman-to-integer) |
+| [0066-plus-one](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/0066-plus-one) |
 | [0390-elimination-game](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/0390-elimination-game) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0507-perfect-number](https://github.com/ujjwal31012003-coder/dsa-solution/tree/master/0507-perfect-number) |
